@@ -1,4 +1,4 @@
-FROM golang:1.17
+FROM golang:1.26
 
 WORKDIR /app
 
@@ -8,7 +8,9 @@ RUN go mod download
 
 COPY server server/
 
-RUN go build -o neopixels ./server
+RUN --mount=type=cache,target=/go/pkg/mod \
+    --mount=type=cache,target=/root/.cache/go-build \
+	CGO_ENABLED=1 go build -o neopixels ./server
 
 ENTRYPOINT ["/app/neopixels"]
 

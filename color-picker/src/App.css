@@ -1,15 +1,4 @@
 
-@media (max-width: 500px) {
-	#root {
-		width: 100%;
-	}
-}
-
-@media (min-width: 500px) {
-	#root {
-		width: 500px;
-	}
-}
 
 .home-link {
 	text-align: center;

@@ -10,7 +10,9 @@ export class Solid {
 			data: {color: this.color.rgb()}
 		};
 	}
-
+	fingerprint() {
+		return `SOLID|${this.color.rgb().join("|")}`
+	}
 	static fromArr(rgb) {
 		return new Solid(Color.fromArr(rgb));
 	}
@@ -28,8 +30,20 @@ export class Sequence {
 			}
 		};
 	}
+	fingerprint() {
+		return `SEQUENCE|${this.colors.flatMap(c => c.rgb()).join("|")}`;
+	}
 	static fromArrs(rgbs) {
 		return new Sequence(rgbs.map(Color.fromArr));
+	}
+}
+
+export function parsePattern({type, data}) {
+	switch (type) {
+	case "SEQUENCE":
+			return Sequence.fromArrs(data.colors);
+	case "SOLID":
+			return Solid.fromArr(data.color);
 	}
 }
 

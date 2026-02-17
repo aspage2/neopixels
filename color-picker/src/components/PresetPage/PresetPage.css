@@ -4,9 +4,68 @@
 }
 
 .preset-page-button {
-	width: 48%;
+	width: 100%;
 	box-sizing: border-box;
 	height: 70px;
-	margin-bottom: 5px;
 	font-size: 1.4rem;
 }
+
+#preset-page-status {
+	width: 100%;
+	margin: 20px;
+	max-width: 600px;
+	position: relative;
+}
+
+#preset-page-status * {
+	display: inline-block;
+	margin-right: 10px;
+	vertical-align: middle;
+}
+
+#preset-page-status h2 {
+	margin: 0 10px;
+	display: inline-block;
+}
+
+.fav-indicator {
+	margin: 0 10px;
+	padding: 5px;
+	line-height: 20px;
+	border-radius: 5px;
+	position: absolute;
+	right: 0;
+	top: 10px;
+}
+
+h4.fav-indicator {
+	box-shadow: 1px 1px 10px black;
+	background: #333;
+	font-size: 1.2rem;
+}
+
+#preset-page-status-indicator {
+	height: 70px;
+	width: 100%;
+	border-radius: 10px;
+}
+
+.preset-page-content .preset {
+	display: inline-block;
+	width: 180px;
+	position: relative;
+	margin: 3px;
+	line-height: 70px;
+}
+
+.preset-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	z-index: 100;
+	border-radius: 5px;
+}
+

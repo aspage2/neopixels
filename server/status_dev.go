@@ -28,7 +28,7 @@ func (this *StatusHandler) InitializeServer(sm *http.ServeMux) {
 	}
 	http.Handle("/lights/", proxy)
 	
-	fmt.Printf("Initialized DEV proxy to the Raspberry Pi at %s. All /lights/* calls will be proxied do this server.", this.forwardaddr)
+	fmt.Printf("Initialized DEV proxy to the Raspberry Pi at %s. All /lights/* calls will be proxied do this server.\n", this.forwardaddr)
 }
 
 func (this *StatusHandler) proxydirector(req *http.Request) {

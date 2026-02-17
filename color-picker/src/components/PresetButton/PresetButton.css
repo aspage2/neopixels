@@ -5,7 +5,6 @@
 	background: black; 
 	color: white;
 	min-width: 100px;
-	margin: 2px;
 }
 
 .pattern-sequence {
@@ -17,7 +16,7 @@
   font-size: 1rem;
   border-radius: 5px;
   cursor: pointer;
-  z-index: 0;
+  /*z-index: 0;*/
 }
 
 /* the rainbow border */
@@ -33,6 +32,6 @@
     linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
           mask-composite: exclude;
-  z-index: -1;
+  /*z-index: -1;*/
 }
 

@@ -18,7 +18,7 @@ export function Header() {
 					index="true"
 					className={({isActive}) => isActive ? "nav-link active" : "nav-link"} 
 					to="/"
-				>Presets</NavLink>
+				>Favorites</NavLink>
 				<NavLink 
 					className={({isActive}) => isActive ? "nav-link active" : "nav-link"} 
 					to="/builder"
